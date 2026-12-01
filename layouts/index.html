@@ -151,13 +151,13 @@
     <h3>{{ .institution }}</h3>
     {{ range .groups }}
     <h4 class="teaching-role">{{ .heading }}</h4>
-    <p class="teaching-duties"><strong>Duties</strong> — {{ .duties }}</p>
     <ul class="simple-list">
       {{ range .courses }}
       <li>
         <span class="list-title">{{ .course }}</span>
         <span class="list-meta"> — {{ .term }}</span>
         <p class="course-description">{{ .description }}</p>
+        <p class="teaching-duties"><strong>Duties</strong> — {{ .duties }}</p>
       </li>
       {{ end }}
     </ul>

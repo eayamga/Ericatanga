@@ -568,15 +568,8 @@ h3 {
   font-size: 1rem;
 }
 
-.teaching-duties,
-.course-description {
-  font-size: 0.9375rem;
-}
-
+.course-description,
 .teaching-duties {
-  margin: 0 0 0.75rem;
-}
-
-.course-description {
+  font-size: 0.9375rem;
   margin: 0.25rem 0 0;
 }

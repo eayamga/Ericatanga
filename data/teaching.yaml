@@ -1,50 +1,54 @@
 - institution: "Texas Tech University"
   groups:
     - heading: "Instructor"
-      duties: "Teach class sessions, prepare and assign quizzes, write exams, and grade student work."
       courses:
         - course: "Principles of Microeconomics"
           term: "Fall 2025, Spring 2026, Fall 2026"
           description: "Introduces supply and demand, elasticity, consumer and firm decisions, market structure, and market failures."
+          duties: "Teach class sessions, prepare and assign quizzes, write exams, and grade student work."
 
     - heading: "Teaching Assistant — Graduate Courses"
-      duties: "Support course instruction and help students work through graduate-level economic models and problem sets."
       courses:
         - course: "Microeconomics II (PhD Game Theory)"
           term: "Spring 2024"
           description: "Studies strategic interaction in static and dynamic games, with an emphasis on equilibrium concepts."
+          duties: "Support course instruction and help students work through strategic games and equilibrium exercises."
         - course: "Macroeconomic Theory and Policy (PhD)"
           term: "Fall 2023"
           description: "Uses graduate-level macroeconomic models to study aggregate economic outcomes and policy."
+          duties: "Support course instruction and help students work through macroeconomic models and policy exercises."
 
     - heading: "Teaching Assistant — Undergraduate Courses"
-      duties: "Support course instruction and help students apply economic concepts to coursework and practice problems."
       courses:
         - course: "Monetary Economics"
           term: "Spring 2025"
           description: "Examines the role of money, central banks, and monetary policy in shaping inflation and economic activity."
+          duties: "Help students apply models of money and monetary policy to coursework and practice problems."
         - course: "Game Theory (undergraduate)"
           term: "Spring 2024"
           description: "Introduces strategic decision-making, including how to represent games and find Nash equilibria."
+          duties: "Help students represent strategic interactions and solve for Nash equilibria in practice problems."
         - course: "Principles of Money, Banking, and Credit"
           term: "Fall 2023"
           description: "Introduces money, credit markets, commercial banking, and the role of the Federal Reserve."
+          duties: "Help students apply concepts in money, banking, and credit to coursework and practice problems."
 
 - institution: "Kwame Nkrumah University of Science and Technology"
   groups:
     - heading: "Teaching Assistant — Graduate Courses"
-      duties: "Support course instruction and help students work through microeconomic models and theory exercises."
       courses:
         - course: "Microeconomic Theory I (M.Phil.)"
           term: "Semester I"
           description: "Develops formal models of consumer choice, production, and firm behavior."
+          duties: "Help students work through models of consumer choice, production, and firm behavior."
 
     - heading: "Teaching Assistant — Undergraduate Courses"
-      duties: "Support course instruction and help students work through econometrics and applied economics exercises."
       courses:
         - course: "Advanced Econometrics"
           term: "Fall 2019, Spring 2020"
           description: "Develops regression methods and statistical inference for analyzing economic data."
+          duties: "Help students work through regression and statistical inference exercises."
         - course: "Environmental and Resource Economics"
           term: "Fall 2019, Spring 2020"
           description: "Applies economic analysis to pollution, environmental policy, and the management of natural resources."
+          duties: "Help students apply economic models to environmental policy and natural resource exercises."

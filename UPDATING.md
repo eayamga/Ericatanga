@@ -50,10 +50,10 @@ In `data/teaching.yaml`, find the institution and the appropriate role under
 - course: "Course Name"
   term: "Fall 2026"
   description: "Summarize the topics covered in the course."
+  duties: "Describe your responsibilities for this course."
 ```
 
-List multiple terms in one entry for a recurring course. Update the role's
-`duties` field to describe responsibilities common to that group.
+List multiple terms in one entry for a recurring course.
 
 ## Add a presentation
 
