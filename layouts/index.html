@@ -147,14 +147,22 @@
   {{ with site.Data.teaching }}
   <section id="teaching" aria-labelledby="teaching-heading">
     <h2 id="teaching-heading">Teaching</h2>
+    {{ range . }}
+    <h3>{{ .institution }}</h3>
+    {{ range .groups }}
+    <h4 class="teaching-role">{{ .heading }}</h4>
+    <p class="teaching-duties"><strong>Duties</strong> — {{ .duties }}</p>
     <ul class="simple-list">
-      {{ range . }}
+      {{ range .courses }}
       <li>
         <span class="list-title">{{ .course }}</span>
-        <span class="list-meta"> — {{ .role }}, {{ .institution }}, {{ .term }}</span>
+        <span class="list-meta"> — {{ .term }}</span>
+        <p class="course-description">{{ .description }}</p>
       </li>
       {{ end }}
     </ul>
+    {{ end }}
+    {{ end }}
   </section>
   {{ end }}
 

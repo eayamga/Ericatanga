@@ -561,3 +561,22 @@ h3 {
   color: var(--color-text-muted);
   margin-bottom: 1.5rem;
 }
+
+/* Teaching */
+.teaching-role {
+  margin: 1rem 0 0.35rem;
+  font-size: 1rem;
+}
+
+.teaching-duties,
+.course-description {
+  font-size: 0.9375rem;
+}
+
+.teaching-duties {
+  margin: 0 0 0.75rem;
+}
+
+.course-description {
+  margin: 0.25rem 0 0;
+}

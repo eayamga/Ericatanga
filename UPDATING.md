@@ -43,14 +43,17 @@ Edit `hugo.yaml` under the `params:` section.
 
 ## Add a teaching entry
 
-Edit `data/teaching.yaml` and add:
+In `data/teaching.yaml`, find the institution and the appropriate role under
+`groups`. Add an entry under that role's `courses` list.
 
 ```yaml
 - course: "Course Name"
-  role: "Instructor"
-  institution: "Texas Tech University"
   term: "Fall 2026"
+  description: "Summarize the topics covered in the course."
 ```
+
+List multiple terms in one entry for a recurring course. Update the role's
+`duties` field to describe responsibilities common to that group.
 
 ## Add a presentation
 
