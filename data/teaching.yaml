@@ -46,10 +46,10 @@
       courses:
         - course: "Advanced Econometrics"
           term: "Fall 2019, Spring 2020"
-          description: ""
-          duties: "Supported a class of 247 students; led structured tutoring sessions reinforncing lecture material; graded homework and exams; and held office hours to help students with assignments and class projects."
+          description: "This course builds on introductory regression analysis to cover modern econometric methods used in empirical economic research. Topics include asymptotic theory, instrumental variables (IV) and two-stage least squares (2SLS), panel data models (fixed effects, random effects, and first differencing), difference-in-differences, regression discontinuity designs, and limited dependent variable models (probit, logit, and Tobit). Students gain hands-on experience estimating models with statistical software and execute an independent empirical research project."
+          duties: "Supported a class of 247 students; Led weekly applied econometrics lab sessions, instructing students on data cleaning, model estimation, and causal inference techniques (IV, DID, panel data) in Stata; led structured tutoring sessions reinforncing lecture material; graded homework and exams; and held office hours to help students with assignments and class projects."
         - course: "Environmental and Resource Economics"
           term: "Fall 2019, Spring 2020"
-          description: ""
+          description: "This course applies microeconomic principles to analyze environmental degradation and the management of natural resources. Topics include externalities, public goods, property rights, cost-benefit analysis, and non-market valuation techniques. The course evaluates market-based and regulatory environmental policies such as emissions taxes, cap-and-trade systems, and command-and-control standards—alongside the optimal dynamic extraction of non-renewable resources (e.g., fossil fuels) and the sustainable management of renewable resources (e.g., fisheries and forestry). Contemporary applications include climate change policy, energy transitions, and environmental justice."
           duties: "Supported a class of 93 students; led structured tutoring sessions reinforncing lecture material; graded homework and exams; and held office hours to help students with assignments and class projects."
 
