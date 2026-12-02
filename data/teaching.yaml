@@ -5,7 +5,7 @@
         - course: "Principles of Microeconomics"
           term: "Fall 2025, Spring 2026, Fall 2026"
           description: "Three-credit Undergraduate course. This introductory course examines how consumers, firms, and governments make decisions when resources are scarce. The course begins with opportunity cost, marginal analysis, comparative advantage, and the gains from trade. The course extends to demand and supply, elasticities of demand and supply, consumer and producer surplus, and utility theory. The course also covers consumer choice, production costs, market structures, externalities, and public goods."
-          duties: "Teach; design the syllabus and lecture notes and slides; wrote practice tests and final examinations with answer keys; grade all assignments, quizzes, and examinations."
+          duties: "Teach; design the syllabus and lecture notes and slides; hold office hours to help students with course material, homeworks, and class projects; wrote practice tests and final examinations with answer keys; grade all assignments, quizzes, and examinations."
 
     - heading: "Teaching Assistant — Graduate Courses"
       courses:
@@ -16,22 +16,22 @@
         - course: "Macroeconomic Theory and Policy (PhD)"
           term: "Fall 2023"
           description: "Macroeconomic Theory and Policy is a semester-long first-year graduate course in macroeconomics. The course aims to provide an introduction to modern macroeconomics built on microfoundations. The primary objective of the course is to develop an understanding of macroeconomic models: how to create one, how to solve them, and what questions can be answered by using them. Methods and tools will be presented throughout the course. In particular, we will learn about constrained optimization problems including stochastic and dynamic problems. Several economic issues will be discussed, but we mainly focus on building a framework to understand fluctuations in output, consumption, savings, investment, asset prices, and interest rates."
-          duties: "Support course instruction; grade homeworks, quizzes, and examinations; tutor and help students work through macroeconomic models and policy exercises."
+          duties: "Support course instruction; grade homeworks, quizzes, and examinations; hold office hours to assist students work through course material; tutor and help students work through macroeconomic models and policy exercises."
 
     - heading: "Teaching Assistant — Undergraduate Courses"
       courses:
         - course: "Monetary Economics"
           term: "Spring 2025"
-          description: "This course examines the role of money in the economy and how central banks conduct monetary policy. Students analyze how policy decisions affect interest rates, inflation, and real economic activity."
-          duties: "Help students apply models of money and monetary policy to coursework and practice problems."
+          description: "The course examines the role of money, financial institutions, and central banking in the modern economy. This course covers the determination of interest rates, the money supply process, and the transmission mechanisms of monetary policy. Students will analyze central bank decision-making, inflation dynamics, and the impact of monetary policy on macroeconomic stability and financial markets."
+          duties: "Supported a class of 25 students; led structured tutoring sessions reinforncing lecture material; graded homework and exams; and held office hours to help students with assignments and class projects."
         - course: "Game Theory (undergraduate)"
           term: "Spring 2024"
-          description: "This course introduces game theory as a framework for analyzing decisions whose outcomes depend on the choices of others. Students use payoff matrices to represent strategic situations and apply Nash equilibrium to problems of competition and cooperation."
-          duties: "Help students represent strategic interactions and solve for Nash equilibria in practice problems."
+          description: "This undergraduate course in Game Theory offers a comprehensive introduction to the study of strategic interactions among rational decision-makers. It is designed to equip students with the fundamental concepts and tools of game theory, emphasizing both theoretical underpinnings and real-world applications. The course covers topics such as Nash equilibrium, mixed strategies, repeated games, Bayesian games. Through a blend of lectures and interactive problem-solving sessions, students will explore how game theory can be applied in economics and other environments."
+          duties: "Supported a class of 37 students; led structured tutoring sessions reinforncing lecture material; graded homework and exams; and held office hours to help students with assignments and class projects."
         - course: "Principles of Money, Banking, and Credit"
           term: "Fall 2023"
-          description: "This course examines the role of money, financial intermediaries, and credit markets in the U.S. economy. Students study how banks channel funds from savers to borrowers and how the Federal Reserve influences interest rates and credit conditions."
-          duties: "Help students apply concepts in money, banking, and credit to coursework and practice problems."
+          description: "This course examines the role of money, financial intermediaries, and credit markets in the U.S. economy."
+          duties: "Supported a class of 47 students; led structured tutoring sessions reinforncing lecture material; graded homework and exams; and held office hours to help students with assignments and class projects."
 
 - institution: "Kwame Nkrumah University of Science and Technology"
   groups:
