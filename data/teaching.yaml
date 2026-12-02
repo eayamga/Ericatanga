@@ -11,12 +11,12 @@
       courses:
         - course: "Microeconomics II (PhD Game Theory)"
           term: "Spring 2024"
-          description: "This doctoral course develops the tools of noncooperative game theory for analyzing strategic interaction. Students characterize equilibria in static and dynamic games and examine how the timing of decisions and the information available to players shape outcomes."
+          description: ""
           duties: "Support course instruction and help students work through strategic games and equilibrium exercises."
         - course: "Macroeconomic Theory and Policy (PhD)"
           term: "Fall 2023"
-          description: "This doctoral course develops formal models of aggregate economic behavior. Students use these models to analyze how households and firms respond to economic shocks and to assess the effects of monetary and fiscal policy on output, employment, and prices."
-          duties: "Support course instruction and help students work through macroeconomic models and policy exercises."
+          description: "Macroeconomic Theory and Policy is a semester-long first-year graduate course in macroeconomics. The course aims to provide an introduction to modern macroeconomics built on microfoundations. The primary objective of the course is to develop an understanding of macroeconomic models: how to create one, how to solve them, and what questions can be answered by using them. Methods and tools will be presented throughout the course. In particular, we will learn about constrained optimization problems including stochastic and dynamic problems. Several economic issues will be discussed, but we mainly focus on building a framework to understand fluctuations in output, consumption, savings, investment, asset prices, and interest rates."
+          duties: "Support course instruction; grade homeworks, quizzes, and examinations; tutor and help students work through macroeconomic models and policy exercises."
 
     - heading: "Teaching Assistant — Undergraduate Courses"
       courses:
