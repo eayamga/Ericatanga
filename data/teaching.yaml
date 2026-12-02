@@ -11,8 +11,8 @@
       courses:
         - course: "Microeconomics II (PhD Game Theory)"
           term: "Spring 2024"
-          description: ""
-          duties: "Support course instruction and help students work through strategic games and equilibrium exercises."
+          description: "This course provides basic preparation for the Ph.D. program. This is the second part of the micro sequence, and it is an introductory course on advanced topics in microeconomic theory, including production and cost minimization, competitive market equilibrium, uncertainty, and a thorough treatment of game theory: strategy, solution concepts for games, strategic behavior, commitment, cooperation, and incentives. The course emphasizes the applications of the theory as much as the theory itself."
+          duties: "Support course instruction; grade homeworks, quizzes, and examinations; tutor and help students work through strategic games and equilibrium exercises."
         - course: "Macroeconomic Theory and Policy (PhD)"
           term: "Fall 2023"
           description: "Macroeconomic Theory and Policy is a semester-long first-year graduate course in macroeconomics. The course aims to provide an introduction to modern macroeconomics built on microfoundations. The primary objective of the course is to develop an understanding of macroeconomic models: how to create one, how to solve them, and what questions can be answered by using them. Methods and tools will be presented throughout the course. In particular, we will learn about constrained optimization problems including stochastic and dynamic problems. Several economic issues will be discussed, but we mainly focus on building a framework to understand fluctuations in output, consumption, savings, investment, asset prices, and interest rates."
