@@ -39,16 +39,17 @@
       courses:
         - course: "Microeconomic Theory I (M.Phil.)"
           term: "Semester I"
-          description: "This graduate course develops formal models of how consumers allocate limited resources and how firms choose inputs and output. Students use constrained optimization to connect individual decisions to demand, production, and cost."
-          duties: "Help students work through models of consumer choice, production, and firm behavior."
+          description: "A rigorous mathematical treatment of modern microeconomic theory at the doctoral level. Topics include preference relations, utility maximization, expenditure minimization, duality theory, and choice under uncertainty. The course also covers the theory of the firm, profit maximization, cost minimization, and partial and general equilibrium analysis, including the fundamental theorems of welfare economics."
+          duties: "Taught sessions of the material; led structured tutoring sessions reinforncing lecture material; graded homework and exams"
 
     - heading: "Teaching Assistant — Undergraduate Courses"
       courses:
         - course: "Advanced Econometrics"
           term: "Fall 2019, Spring 2020"
-          description: "This course develops the statistical tools used to estimate and interpret relationships in economic data. Students apply regression methods, assess the assumptions underlying their estimates, and use hypothesis tests and confidence intervals to draw inferences."
-          duties: "Help students work through regression and statistical inference exercises."
+          description: ""
+          duties: "Supported a class of 247 students; led structured tutoring sessions reinforncing lecture material; graded homework and exams; and held office hours to help students with assignments and class projects."
         - course: "Environmental and Resource Economics"
           term: "Fall 2019, Spring 2020"
-          description: "This course uses economic theory to examine pollution, environmental regulation, and the management of natural resources. Students analyze how externalities affect market outcomes and compare policies for reducing environmental damages and managing scarce resources."
-          duties: "Help students apply economic models to environmental policy and natural resource exercises."
+          description: ""
+          duties: "Supported a class of 93 students; led structured tutoring sessions reinforncing lecture material; graded homework and exams; and held office hours to help students with assignments and class projects."
+
