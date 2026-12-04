@@ -586,3 +586,28 @@ h3 {
   font-size: 0.9375rem;
   margin: 0.25rem 0 0;
 }
+
+.course-materials {
+  margin-top: 0.65rem;
+  font-size: 0.9375rem;
+}
+
+.course-materials ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.25rem 0 0;
+}
+
+.simple-list .course-materials li {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.course-materials a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}

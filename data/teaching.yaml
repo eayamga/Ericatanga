@@ -6,6 +6,13 @@
           term: "Fall 2025, Spring 2026, Fall 2026"
           description: "Three-credit Undergraduate course. This introductory course examines how consumers, firms, and governments make decisions when resources are scarce. The course begins with opportunity cost, marginal analysis, comparative advantage, and the gains from trade. The course extends to demand and supply, elasticities of demand and supply, consumer and producer surplus, and utility theory. The course also covers consumer choice, production costs, market structures, externalities, and public goods."
           duties: "Teach; design the syllabus and lecture notes and slides; hold office hours to help students with course material, homeworks, and class projects; write practice tests and final examinations with answer keys; grade all assignments, quizzes, and examinations."
+          materials:
+            - label: "Teaching Statement (PDF)"
+              url: "files/teaching/teaching-statement.pdf"
+            - label: "Sample Questions"
+              url: "teaching/eco2301-sample-questions/"
+            - label: "Spring 2026 Course Evaluation (PDF)"
+              url: "files/teaching/eco2301-spring-2026-evaluation.pdf"
 
     - heading: "Teaching Assistant — Graduate Courses"
       courses:
