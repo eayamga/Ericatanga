@@ -9,7 +9,15 @@
       <p class="hero-meta">{{ .Site.Params.year }}</p>
       <ul class="social-links" aria-label="Academic and social profiles">
         {{ range .Site.Params.social }}
-        <li><a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a></li>
+        <li>
+          <a href="{{ .url }}" aria-label="{{ .name }}" title="{{ .name }}"{{ if hasPrefix .url "https://" }} target="_blank" rel="noopener noreferrer"{{ end }}>
+            {{ with resources.Get (printf "icons/%s.svg" .icon) }}
+            <img src="{{ .RelPermalink }}" alt="" width="20" height="20">
+            {{ else }}
+            {{ .name }}
+            {{ end }}
+          </a>
+        </li>
         {{ end }}
       </ul>
     </div>
