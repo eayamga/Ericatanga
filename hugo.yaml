@@ -8,7 +8,7 @@ params:
   email: "ericayamga290@gmail.com"
   program: "PhD Candidate, Department of Economics, Texas Tech University"
   year: "Fifth-year PhD Candidate"
-  tagline: "I study health economics and public policy through the lens of industrial organization, examining how information asymmetries affect consumer choices and firm behavior."
+  tagline: "I study how information and public policy shape consumer choices and firm behavior in food and health markets. My research also examines how oil and critical mineral price shocks affect inflation and economic activity during the energy transition."
   photo: "images/eric.png"
   cv_url: "https://drive.google.com/file/d/1eF0_ZaCMz7YFysLz6jbN311r96QbDNvo/view?usp=share_link"
   cv_local: "/files/Ayamga-2.pdf"
@@ -47,7 +47,7 @@ params:
     - "Industrial organization"
     - "Information economics"
     - "Public Economics"
-    - "Energy transition"
+    - "Energy economics and the energy transition"
   social:
     - name: "Email"
       url: "mailto:ericayamga290@gmail.com"
