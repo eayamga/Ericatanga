@@ -1,50 +1,49 @@
 {{ define "main" }}
 <div class="container">
 
-  {{/* Hero */}}
-  <section class="hero" id="about" aria-label="About me">
-    <div class="hero-photo">
-      <img src="{{ .Site.Params.photo | relURL }}" alt="Portrait of {{ .Site.Params.author }}" width="160" height="160">
-    </div>
-    <div class="hero-content">
+  <section class="hero" id="about" aria-labelledby="about-heading">
+    <div class="hero-profile">
+      <img class="profile-portrait" src="{{ .Site.Params.photo | relURL }}" alt="Portrait of {{ .Site.Params.author }}" width="232" height="232">
       <h1>{{ .Site.Title }}</h1>
       <p class="hero-meta">{{ .Site.Params.program }}</p>
       <p class="hero-meta">{{ .Site.Params.year }}</p>
+      <ul class="social-links" aria-label="Academic and social profiles">
+        {{ range .Site.Params.social }}
+        <li><a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a></li>
+        {{ end }}
+      </ul>
+    </div>
+    <div class="hero-content">
+      <h2 id="about-heading">About</h2>
       <p class="hero-tagline">{{ .Site.Params.tagline }}</p>
-      <div class="hero-actions">
-        <a class="btn-cv" href="{{ .Site.Params.cv_url }}" target="_blank" rel="noopener noreferrer">CV (PDF)</a>
-        <ul class="social-links" aria-label="Social links">
-          {{ range .Site.Params.social }}
-          <li><a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a></li>
-          {{ end }}
-        </ul>
+      <a class="btn-cv" href="{{ .Site.Params.cv_url }}" target="_blank" rel="noopener noreferrer">Curriculum Vitae (PDF)</a>
+      <div class="profile-details">
+        {{ with .Site.Params.interests }}
+        <div id="interests">
+          <h3>Research Interests</h3>
+          <ul class="interests">
+            {{ range . }}
+            <li>{{ . }}</li>
+            {{ end }}
+          </ul>
+        </div>
+        {{ end }}
+        {{ with .Site.Params.education }}
+        <div id="education">
+          <h3>Education</h3>
+          <ul class="profile-education">
+            {{ range . }}
+            <li>
+              <strong>{{ .degree }}</strong>
+              <span>{{ .institution }} · {{ .year }}</span>
+            </li>
+            {{ end }}
+          </ul>
+        </div>
+        {{ end }}
       </div>
     </div>
   </section>
-
-  {{/* Interests */}}
-{{ with .Site.Params.interests }}
-<section id="interests" aria-labelledby="interests-heading">
-  <h2 id="interests-heading">Research Interests</h2>
-  <ul class="interests" aria-label="Research interests">
-    {{ range . }}
-    <li class="interest-tag">{{ . }}</li>
-    {{ end }}
-  </ul>
-</section>
-{{ end }}
-
-{{/* Education */}}
-{{ with .Site.Params.education }}
-<section id="education" aria-labelledby="education-heading">
-  <h2 id="education-heading">Education</h2>
-  <ul class="detail-list">
-    {{ range . }}
-    <li>{{ .degree }}, {{ .institution }}, {{ .year }}</li>
-    {{ end }}
-  </ul>
-</section>
-{{ end }}
 
   {{/* Research */}}
   {{ $papers := site.Data.papers }}
