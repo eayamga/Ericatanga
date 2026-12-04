@@ -1,0 +1,86 @@
+{{ define "main" }}
+<div class="container">
+  {{/* Research */}}
+  {{ $papers := site.Data.papers }}
+  {{ if $papers }}
+  <section id="research" aria-labelledby="research-heading">
+    <h1 id="research-heading">{{ .Title }}</h1>
+
+    {{ range $papers }}
+      {{ if .job_market_paper }}
+      <div class="jmp-card">
+        <span class="status-badge">Job Market Paper</span>
+        <h2 class="paper-title">
+          {{ if .link }}
+          <a href="{{ .link }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
+          {{ else if .pdf }}
+          <a href="{{ .pdf | relURL }}">{{ .title }}</a>
+          {{ else }}
+          {{ .title }}
+          {{ end }}
+        </h2>
+        <p class="paper-authors">{{ delimit .authors ", " }}</p>
+        {{ with .abstract }}
+        <p class="abstract">{{ . }}</p>
+        {{ end }}
+        {{ if .link }}
+        <p><a href="{{ .link }}" target="_blank" rel="noopener noreferrer">Read paper →</a></p>
+        {{ end }}
+      </div>
+      {{ end }}
+    {{ end }}
+
+    {{ $working := where $papers "status" "working paper" }}
+    {{ $working = where $working "job_market_paper" false }}
+    {{ if $working }}
+    <h2>Working Papers</h2>
+    <ul class="paper-list">
+      {{ range $working }}
+      <li class="paper-item">
+        <p class="paper-authors">{{ delimit .authors ", " }} ({{ .year }})</p>
+        <p class="paper-title-line">
+          {{ if .link }}
+          <a href="{{ .link }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
+          {{ else if .pdf }}
+          <a href="{{ .pdf | relURL }}">{{ .title }}</a>
+          {{ else }}
+          {{ .title }}
+          {{ end }}
+          <span class="status-badge">Working Paper</span>
+        </p>
+        {{ with .abstract }}
+      <p class="abstract">{{ . }}</p>
+      {{ end }}
+      </li>
+      {{ end }}
+    </ul>
+    {{ end }}
+
+    {{ $published := where $papers "status" "published" }}
+    {{ if $published }}
+    <h2>Publications</h2>
+    <ul class="paper-list">
+      {{ range $published }}
+      <li class="paper-item">
+        <p class="paper-authors">{{ delimit .authors ", " }} ({{ .year }})</p>
+        <p class="paper-title-line">
+          {{ if .link }}
+          <a href="{{ .link }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
+          {{ else if .pdf }}
+          <a href="{{ .pdf | relURL }}">{{ .title }}</a>
+          {{ else }}
+          {{ .title }}
+          {{ end }}
+        </p>
+        {{ with .venue }}
+        <p class="paper-venue"><em>{{ . }}</em></p>
+        {{ end }}
+      </li>
+      {{ end }}
+    </ul>
+    {{ end }}
+  </section>
+  {{ end }}
+
+</div>
+{{ end }}

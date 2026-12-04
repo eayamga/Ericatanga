@@ -45,87 +45,24 @@
     </div>
   </section>
 
-  {{/* Research */}}
-  {{ $papers := site.Data.papers }}
-  {{ if $papers }}
   <section id="research" aria-labelledby="research-heading">
     <h2 id="research-heading">Research</h2>
-
-    {{ range $papers }}
-      {{ if .job_market_paper }}
-      <div class="jmp-card">
-        <span class="status-badge">Job Market Paper</span>
-        <h3 class="paper-title">
-          {{ if .link }}
-          <a href="{{ .link }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
-          {{ else if .pdf }}
-          <a href="{{ .pdf | relURL }}">{{ .title }}</a>
-          {{ else }}
-          {{ .title }}
-          {{ end }}
-        </h3>
-        <p class="paper-authors">{{ delimit .authors ", " }}</p>
-        {{ with .abstract }}
-        <p class="abstract">{{ . }}</p>
-        {{ end }}
-        {{ if .link }}
-        <p><a href="{{ .link }}" target="_blank" rel="noopener noreferrer">Read paper →</a></p>
-        {{ end }}
-      </div>
-      {{ end }}
+    {{ range first 1 (where site.Data.papers "job_market_paper" true) }}
+    <div class="jmp-card">
+      <span class="status-badge">Job Market Paper</span>
+      <h3 class="paper-title">{{ .title }}</h3>
+      <p class="abstract">Using U.S. retail scanner data, I find that the revised Nutrition Facts label led to limited substitution away from high-sugar products. I use a model of consumer attention to evaluate how simpler labels could change purchasing decisions.</p>
+      {{ with .link }}<p><a href="{{ . }}">Read the job market paper</a></p>{{ end }}
+    </div>
     {{ end }}
-
-    {{ $working := where $papers "status" "working paper" }}
-    {{ $working = where $working "job_market_paper" false }}
-    {{ if $working }}
-    <h3>Working Papers</h3>
-    <ul class="paper-list">
-      {{ range $working }}
-      <li class="paper-item">
-        <p class="paper-authors">{{ delimit .authors ", " }} ({{ .year }})</p>
-        <p class="paper-title-line">
-          {{ if .link }}
-          <a href="{{ .link }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
-          {{ else if .pdf }}
-          <a href="{{ .pdf | relURL }}">{{ .title }}</a>
-          {{ else }}
-          {{ .title }}
-          {{ end }}
-          <span class="status-badge">Working Paper</span>
-        </p>
-        {{ with .abstract }}
-      <p class="abstract">{{ . }}</p>
-      {{ end }}
-      </li>
-      {{ end }}
-    </ul>
-    {{ end }}
-
-    {{ $published := where $papers "status" "published" }}
-    {{ if $published }}
-    <h3>Publications</h3>
-    <ul class="paper-list">
-      {{ range $published }}
-      <li class="paper-item">
-        <p class="paper-authors">{{ delimit .authors ", " }} ({{ .year }})</p>
-        <p class="paper-title-line">
-          {{ if .link }}
-          <a href="{{ .link }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
-          {{ else if .pdf }}
-          <a href="{{ .pdf | relURL }}">{{ .title }}</a>
-          {{ else }}
-          {{ .title }}
-          {{ end }}
-        </p>
-        {{ with .venue }}
-        <p class="paper-venue"><em>{{ . }}</em></p>
-        {{ end }}
-      </li>
-      {{ end }}
-    </ul>
-    {{ end }}
+    <a href="{{ "research/" | relURL }}">View all research</a>
   </section>
-  {{ end }}
+
+  <section id="teaching" aria-labelledby="teaching-heading">
+    <h2 id="teaching-heading">Teaching</h2>
+    <p>I teach Principles of Microeconomics at Texas Tech University. My teaching experience also includes graduate and undergraduate courses at Texas Tech and Kwame Nkrumah University of Science and Technology.</p>
+    <a href="{{ "teaching/" | relURL }}">View courses and teaching materials</a>
+  </section>
 
   {{/* Software */}}
   {{ with site.Data.projects }}
@@ -142,98 +79,6 @@
   </section>
   {{ end }}
 
-  {{/* Teaching */}}
-  {{ with site.Data.teaching }}
-  <section id="teaching" aria-labelledby="teaching-heading">
-    <h2 id="teaching-heading">Teaching</h2>
-    {{ range . }}
-    <h3>{{ .institution }}</h3>
-    {{ range .groups }}
-    <h4 class="teaching-role">{{ .heading }}</h4>
-    <ul class="simple-list">
-      {{ range .courses }}
-      <li>
-        <strong>{{ .course }}</strong>
-        <span class="list-meta"> — {{ .term }}</span>
-        <p class="course-description">{{ .description }}</p>
-        <p class="teaching-duties"><strong>Duties</strong> — {{ .duties }}</p>
-        {{ with .materials }}
-        <div class="course-materials">
-          <strong>Teaching Materials</strong>
-          <ul aria-label="Teaching materials">
-            {{ range . }}
-            <li><a href="{{ .url | relURL }}">{{ .label }}</a></li>
-            {{ end }}
-          </ul>
-        </div>
-        {{ end }}
-      </li>
-      {{ end }}
-    </ul>
-    {{ end }}
-    {{ end }}
-  </section>
-  {{ end }}
-
-  {{/* Awards */}}
-  {{ with site.Data.awards }}
-  <section id="awards" aria-labelledby="awards-heading">
-    <h2 id="awards-heading">Awards &amp; Fellowships</h2>
-    <ul class="simple-list">
-      {{ range . }}
-      <li>
-        <span class="list-title">{{ .title }}</span>
-        <span class="list-meta"> — {{ .organization }}, {{ .year }}</span>
-      </li>
-      {{ end }}
-    </ul>
-  </section>
-  {{ end }}
-
- {{/* Presentations / News */}}
-{{ with site.Data.presentations }}
-<section id="news" aria-labelledby="news-heading">
-  <h2 id="news-heading">Presentations</h2>
-  <ul class="simple-list">
-    {{ range . }}
-    <li>
-      <span class="list-title">{{ .title }}</span>
-      <span class="list-meta"> — {{ .venue }}, {{ .date }}</span>
-      {{ with .paper }}
-      <div class="list-meta">
-        <strong>Paper:</strong> {{ . }}
-      </div>
-      {{ end }}
-    </li>
-    {{ end }}
-  </ul>
-</section>
-{{ end }}
-
-   {{/* Referee Service */}}
-  {{ with site.Data.review }}
-  <section id="news" aria-labelledby="news-heading">
-    <h2 id="news-heading">Referee Service</h2>
-    <ul class="simple-list">
-      {{ range . }}
-      <li>
-        <span class="list-title">{{ .title }}</span>
-      </li>
-      {{ end }}
-    </ul>
-  </section>
-  {{ end }}
-
-   {{ with .Site.Params.affiliations }}
-  <div class="detail-block">
-    <h3>Professional Affiliations</h3>
-    <ul class="detail-list">
-      {{ range . }}
-      <li>{{ . }}</li>
-      {{ end }}
-    </ul>
-  </div>
-  {{ end }}
  {{/* contact */}} 
   <section id="contact" aria-labelledby="contact-heading"> 
     <h2 id="contact-heading">Contact</h2> 

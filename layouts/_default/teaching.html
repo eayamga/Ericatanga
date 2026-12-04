@@ -1,0 +1,37 @@
+{{ define "main" }}
+<div class="container">
+  {{/* Teaching */}}
+  {{ with site.Data.teaching }}
+  <section id="teaching" aria-labelledby="teaching-heading">
+    <h1 id="teaching-heading">{{ $.Title }}</h1>
+    {{ range . }}
+    <h2>{{ .institution }}</h2>
+    {{ range .groups }}
+    <h3 class="teaching-role">{{ .heading }}</h3>
+    <ul class="simple-list">
+      {{ range .courses }}
+      <li>
+        <strong>{{ .course }}</strong>
+        <span class="list-meta"> — {{ .term }}</span>
+        <p class="course-description">{{ .description }}</p>
+        <p class="teaching-duties"><strong>Duties</strong> — {{ .duties }}</p>
+        {{ with .materials }}
+        <div class="course-materials">
+          <strong>Teaching Materials</strong>
+          <ul aria-label="Teaching materials">
+            {{ range . }}
+            <li><a href="{{ .url | relURL }}">{{ .label }}</a></li>
+            {{ end }}
+          </ul>
+        </div>
+        {{ end }}
+      </li>
+      {{ end }}
+    </ul>
+    {{ end }}
+    {{ end }}
+  </section>
+  {{ end }}
+
+</div>
+{{ end }}

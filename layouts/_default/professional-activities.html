@@ -1,0 +1,64 @@
+{{ define "main" }}
+<div class="container">
+  <h1>{{ .Title }}</h1>
+   {{ with .Site.Params.affiliations }}
+  <section id="affiliations" aria-labelledby="affiliations-heading">
+    <h2 id="affiliations-heading">Professional Affiliations</h2>
+    <ul class="detail-list">
+      {{ range . }}
+      <li>{{ . }}</li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+  {{/* Awards */}}
+  {{ with site.Data.awards }}
+  <section id="awards" aria-labelledby="awards-heading">
+    <h2 id="awards-heading">Awards &amp; Fellowships</h2>
+    <ul class="simple-list">
+      {{ range . }}
+      <li>
+        <span class="list-title">{{ .title }}</span>
+        <span class="list-meta"> — {{ .organization }}, {{ .year }}</span>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+
+ {{/* Presentations / News */}}
+{{ with site.Data.presentations }}
+<section id="presentations" aria-labelledby="presentations-heading">
+  <h2 id="presentations-heading">Conference Presentations</h2>
+  <ul class="simple-list">
+    {{ range . }}
+    <li>
+      <span class="list-title">{{ .title }}</span>
+      <span class="list-meta"> — {{ .venue }}, {{ .date }}</span>
+      {{ with .paper }}
+      <div class="list-meta">
+        <strong>Paper:</strong> {{ . }}
+      </div>
+      {{ end }}
+    </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
+
+   {{/* Referee Service */}}
+  {{ with site.Data.review }}
+  <section id="referee-service" aria-labelledby="referee-service-heading">
+    <h2 id="referee-service-heading">Referee Service</h2>
+    <ul class="simple-list">
+      {{ range . }}
+      <li>
+        <span class="list-title">{{ .title }}</span>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+
+</div>
+{{ end }}

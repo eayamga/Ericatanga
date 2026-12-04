@@ -14,4 +14,4 @@ These practice questions cover scarcity, opportunity cost, marginal analysis, an
 
 5. **Incentives.** The university raises the price of parking near campus and increases the frequency of its shuttle service. Explain how each change affects the relative attractiveness of driving and riding the shuttle. Give one reason some students might continue driving.
 
-[Back to Teaching](/#teaching)
+[Back to Teaching](/teaching/)

@@ -71,11 +71,14 @@ params:
 menu:
   main:
     - name: Research
-      url: "/#research"
+      pageRef: "/research"
       weight: 10
     - name: Teaching
-      url: "/#teaching"
+      pageRef: "/teaching"
       weight: 20
+    - name: Professional Activities
+      pageRef: "/professional-activities"
+      weight: 25
     - name: CV
       url: "https://drive.google.com/file/d/1i9ELWjuviPYLHdMgUuiH3tpbvYKG-qrW/view?usp=sharing"
       weight: 30
